@@ -1,1 +1,1 @@
-print("Steam curls from a midnight bowl where silky noodles lift rich miso broth, a molten egg, and chili oil that warms like a hug.")
+print("Simmer miso, garlic, ginger, and sesame in rich stock, pour over springy noodles, then crown with a jammy egg, chili oil, scallions, and nori.")
